@@ -1,0 +1,22 @@
+# Binaries & archives
+*.war
+*.jar
+*.jpi
+*.hpi
+
+# Jenkins runtime, secrets, plugins, caches, and user credentials
+home/war/
+home/plugins/
+home/caches/
+home/secrets/
+home/users/
+home/updates/
+home/fingerprints/
+home/logs/
+home/nodes/
+home/workspace/
+home/*.key
+home/*.xml
+!home/jobs/
+home/jobs/*/builds/*/archive/
+home/jobs/*/workspace/
